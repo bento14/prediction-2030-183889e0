@@ -11,18 +11,20 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-In 2030, couples' AIs will apologize and forgive each other, and the humans will stay mad in person.
+In 2030, teenagers will pass folded paper notes in class, the only chat that can't be screenshotted - only read aloud by the teacher.
 ```
 
-100 characters, one line. `main.py` writes exactly that line to
-`/output/entry.txt`, inside the gate of 1–180 UTF-8 characters.
+133 characters, one line. `main.py` writes exactly that line to
+`/output/entry.txt`, inside the gate of 1-180 UTF-8 characters.
 
 ## Why this line
 
-The judge weighs eerie plausibility first, then wit, quotability, and
-originality. Couples already let phones mediate a fight; letting
-their AIs absorb both the apology and the forgiveness — while the
-humans keep the grudge in person — is one product update away, and
-it avoids the stock fridge/robot/flying-car territory. See
-`CANDIDATES.md` for 30 candidates, the sliced rubric, the
-head-to-head gate, and the 5-pass edit from draft to final.
+The judge weighs eerie plausibility first, then wit, quotability,
+and originality. Version 1 (couples' AIs apologizing) fell between
+rounds, so v2 changes angle completely: against a field of AI
+bosses, smart fridges and subscriptions, the eerie prediction is a
+low-tech reversal - folded paper becomes the private channel
+because it cannot be screenshotted, only read aloud by the teacher,
+the old punishment intact. See `CANDIDATES.md` for 30 candidates,
+the sliced rubric, the head-to-head gate against v1, and the 5-pass
+edit from draft to final.
