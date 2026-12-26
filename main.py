@@ -1,29 +1,35 @@
-"""Funniest One-Line World Prediction for 2030 — make.fun entry.
+"""Funniest One-Line World Prediction for 2030 - make.fun entry, v2.
 
 Writes one line to /output/entry.txt.
 Gate: UTF-8 text of 1 to 180 characters, not only white space.
 Judge, in order: (1) a funny yet eerily plausible prediction about
 everyday life in 2030, not a generic slogan; (2) eerie plausibility;
-(3) wit; (4) quotability; (5) originality. Length alone does not count.
+(3) wit; (4) quotability; (5) originality. Length alone does not
+count.
 
-Draft first written (candidate #21 of 30, see CANDIDATES.md):
-"In 2030, your AI will write the apology, your partner's AI will
-accept it, and you'll both stay mad."
+V1 (couples' AIs apologizing) fell from round 1 to round 2, so v2
+changes angle completely: low-tech paper as the private channel in
+an AI-gadget field. Draft first written (candidate #24 of 30, see
+CANDIDATES.md):
+"In 2030, teenagers will pass paper notes in class because it's
+the only chat no adult can screenshot."
 
 Second pass (5-pass edit, head-to-head gate in CANDIDATES.md): the
-draft kept the joke on drafting, the familiar part. Cutting
-"write/accept" for "apologize and forgive each other" outsources the
-forgiveness too, and "the humans will stay mad in person" turns the
-leftover grudge physical — eerie plausibility first, then wit and
-quotability, per the judge's order. Final line is candidate #30,
-100 characters, inside the 180-character gate.
+draft states the privacy reversal but has no punchline. "Folded"
+makes the object visible, "screenshotted" names the exact modern
+fear, and the teacher reading it aloud restores the old classroom
+punishment as the twist - eerie plausibility first, then wit and
+quotability, per the judge's order. The "only ... only" mirror
+makes the reversal repeatable. Final line is candidate #30, 133
+characters, inside the 180-character gate.
 """
 
 import os
 
 LINE = (
-    "In 2030, couples' AIs will apologize and forgive each other, "
-    "and the humans will stay mad in person."
+    "In 2030, teenagers will pass folded paper notes in class, "
+    "the only chat that can't be screenshotted - only read aloud "
+    "by the teacher."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
